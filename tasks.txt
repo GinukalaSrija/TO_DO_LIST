@@ -1,0 +1,4 @@
+walking|1
+dinner date|0
+project|1
+call bittu|1
